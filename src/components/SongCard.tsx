@@ -33,14 +33,14 @@ export default function SongCard({ song }: SongCardProps) {
           className="absolute inset-0 flex items-center justify-center bg-gradient-to-br from-[#1a1a2e] to-[#16213e]"
           style={{ display: thumbnailUrl ? 'none' : 'flex' }}
         >
-          <svg className="w-16 h-16 text-gray-600" fill="currentColor" viewBox="0 0 24 24">
+          <svg className="w-16 h-16 text-gray-600" width="64" height="64" fill="currentColor" viewBox="0 0 24 24">
             <path d="M12 3a9 9 0 1 0 9 9A9 9 0 0 0 12 3zm-2 13.5v-9l6 4.5z" />
           </svg>
         </div>
         {/* Play overlay on hover */}
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity bg-black/30">
           <div className="w-12 h-12 rounded-full bg-black/70 flex items-center justify-center">
-            <svg className="w-6 h-6 text-white ml-1" fill="currentColor" viewBox="0 0 24 24">
+            <svg className="w-6 h-6 text-white ml-1" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
               <path d="M8 5v14l11-7z" />
             </svg>
           </div>

@@ -21,6 +21,8 @@ export default function Header({ onSearch }: HeaderProps) {
       <Link to="/" className="flex items-center gap-1 shrink-0" onClick={() => onSearch('')}>
         <svg
           className="w-8 h-8 text-red-500"
+          width="32"
+          height="32"
           viewBox="0 0 24 24"
           fill="currentColor"
         >
@@ -45,7 +47,7 @@ export default function Header({ onSearch }: HeaderProps) {
           type="submit"
           className="bg-[#222222] border border-l-0 border-[#303030] text-white px-4 rounded-r-full hover:bg-[#3a3a3a] transition-colors"
         >
-          <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <svg className="w-4 h-4" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
           </svg>
         </button>

@@ -21,7 +21,7 @@ export default function SongGrid({ songs, loading, error, searchQuery }: SongGri
   if (error) {
     return (
       <div className="flex flex-col items-center justify-center py-24 gap-4">
-        <svg className="w-16 h-16 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <svg className="w-16 h-16 text-red-500" width="64" height="64" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
         </svg>
         <p className="text-gray-300 text-lg font-medium">Failed to load songs</p>
@@ -44,7 +44,7 @@ export default function SongGrid({ songs, loading, error, searchQuery }: SongGri
   if (filtered.length === 0) {
     return (
       <div className="flex flex-col items-center justify-center py-24 gap-4">
-        <svg className="w-16 h-16 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <svg className="w-16 h-16 text-gray-600" width="64" height="64" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9.172 16.172a4 4 0 0 1 5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" />
         </svg>
         <p className="text-gray-300 text-lg font-medium">No songs found</p>
